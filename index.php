@@ -5,11 +5,23 @@
   <meta charset="utf-8" />
   <meta content="width=device-width, initial-scale=1.0" name="viewport" />
   <title>Alba-rosa.cz | PopClicker</title>
+  <link rel="canonical" href="https://alba-rosa.cz/popclicker/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Alba-rosa.cz">
+  <meta property="og:locale" content="cs_CZ">
+  <meta property="og:title" content="PopClicker">
+  <meta property="og:description" content="Klikej, sbírej skóre a odemykej achievementy.">
+  <meta property="og:url" content="https://alba-rosa.cz/popclicker/">
+  <meta property="og:image" content="https://alba-rosa.cz/api/og-image?app=popclicker&amp;title=PopClicker">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="description"
     content="PopClicker: klikej, sbírej skóre a odemykej achievementy. Vyber si postavu a začni své klikací dobrodružství hned teď." />
 
   <!-- Favicons -->
-  <link href="./assets/img/icon.ico" rel="shortcut icon" type="image/x-icon" />
+  <link rel="icon" href="https://alba-rosa.cz/static/logos/popclicker.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="https://alba-rosa.cz/static/logos/popclicker-180.png">
 
   <!-- LCP images -->
   <link rel="preload" as="image" href="photo/george1.webp" type="image/webp" fetchpriority="high" />
@@ -700,6 +712,7 @@
   </style>
 
   <!-- End Main CSS -->
+  <script src="/static/consent.js" defer></script>
 </head>
 
 <body>
@@ -797,28 +810,7 @@
   <!--  End Achievement -->
 
   <!-- Template JS File -->
-  <script src="assets/js/main.js?v=2"></script>
-  <script>
-    // Google Analytics loads after the first interaction or shortly after the page has loaded,
-    // so it does not compete with the game for the main thread during startup.
-    (function () {
-      var loaded = false;
-      function loadAnalytics() {
-        if (loaded) return;
-        loaded = true;
-        var s = document.createElement("script");
-        s.async = true;
-        s.src = "https://www.googletagmanager.com/gtag/js?id=G-SPW50ZLEL1";
-        document.head.appendChild(s);
-      }
-      ["pointerdown", "keydown", "touchstart", "scroll"].forEach(function (type) {
-        window.addEventListener(type, loadAnalytics, { once: true, passive: true });
-      });
-      window.addEventListener("load", function () {
-        setTimeout(loadAnalytics, 4000);
-      });
-    })();
-  </script>
+  <script src="assets/js/main.js?v=3"></script>
 </body>
 
 </html>

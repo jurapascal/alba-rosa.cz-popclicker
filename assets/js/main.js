@@ -359,11 +359,3 @@ function handleMouseUp() {
     image.src = "photo/george1.webp";
   }
 }
-
-window.dataLayer = window.dataLayer || [];
-function gtag() {
-  dataLayer.push(arguments);
-}
-gtag("js", new Date());
-
-gtag("config", "G-SPW50ZLEL1");
